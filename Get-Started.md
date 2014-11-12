@@ -1,4 +1,3 @@
-# Web
 ### Prerequisites
 * Install [Node.js](http://nodejs.org/download/)  
 * Install Gulp and Bower with `npm install -g gulp bower`
@@ -7,8 +6,3 @@
 ### Running the Project
 * `gulp` to build an optimized, production-ready version to the `dist` directory
 * `gulp serve` to build the project, wire up dependencies, start and preview the build, and watch for changes
-
-***
-
-# Core
-TBD
