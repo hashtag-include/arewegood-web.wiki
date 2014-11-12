@@ -1,6 +1,6 @@
 ### Prerequisites
 * Install [Ruby](https://www.ruby-lang.org/)  
-* Install Sass with `gem install sass`
+* Install [Sass](http://sass-lang.com/) with `gem install sass`
 * Install [Node.js](http://nodejs.org/)  
 * Install Gulp and Bower with `npm install -g gulp bower`
 * Install a development environment such as [Atom](https://atom.io/) or [Sublime Text](http://www.sublimetext.com/)
