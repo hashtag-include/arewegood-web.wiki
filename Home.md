@@ -1,0 +1,1 @@
+Please see [Get Started](get-started) and [Development Stack](development-stack) for information about the codebase.
