@@ -6,5 +6,6 @@
 * Install a development environment such as [Atom](https://atom.io/) or [Sublime Text](http://www.sublimetext.com/)
 
 ### Running the Project
+* After cloning the repository for the first time, make sure to run `npm install` from the project directory to get the local copy of gulp
 * `gulp` to build an optimized, production-ready version to the `dist` directory
 * `gulp serve` to build the project, wire up dependencies, start and preview the build, and watch for changes
