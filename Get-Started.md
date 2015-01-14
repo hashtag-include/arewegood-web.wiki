@@ -2,7 +2,7 @@
 * Install [Ruby](https://www.ruby-lang.org/)  
 * Install [Sass](http://sass-lang.com/) with `gem install sass` (after installing Ruby)
 * Install [Node.js](http://nodejs.org/)  
-* Install [Gulp](http://gulpjs.com/) with `npm install -g gulp`
+* Install [Gulp](http://gulpjs.com/) with `npm install -g gulp` (after installing Node.js)
 * Install a development environment such as [Atom](https://atom.io/) or [Sublime Text](http://www.sublimetext.com/)
 
 ### Running the Project
