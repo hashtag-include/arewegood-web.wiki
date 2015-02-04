@@ -20,6 +20,7 @@ To add libraries, simply run `bower install --save <package-name>`
 ***
 
 ## Services
-* [Orchestrate](http://orchestrate.io/) DBaaS - Database
 * [Azure](http://azure.microsoft.com/en-us/) PaaS - Cloud Hosting
 * [SendGrid](https://sendgrid.com/) EaaS - Email Infrastructure
+* [MongoLab](https://mongolab.com/) DBaaS - Database
+* [Codeship](https://codeship.com/) CI - Continuous Integration
