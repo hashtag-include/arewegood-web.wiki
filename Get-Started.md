@@ -4,6 +4,7 @@
 * Install [Node.js](http://nodejs.org/)  
 * Install [Gulp](http://gulpjs.com/) with `npm install -g gulp` (after installing Node.js)
 * Install a development environment such as [Atom](https://atom.io/) or [Sublime Text](http://www.sublimetext.com/)
+* Open the OneNote document and download the files in `Files >> Config` and place them in `arewegood-web/config`. This file is not tracked by git so it will not show up in the repository. This means if you are having an issue, check the document and the associated changelog. If you make a change, make sure to upload the new version and add your changes to the changelog.
 
 ### Running the Project
 * After cloning the repository for the first time, run `npm install` and from the project directory
