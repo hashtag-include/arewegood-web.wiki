@@ -10,6 +10,6 @@
 `127.0.0.1 api.arewegood.local`  
 
 ### Running the Project
-* After cloning the repository for the first time, run `npm install` and from the project directory
+* After cloning the repository for the first time, run `(sudo) npm install` and from the project directory
 * `gulp` to build an optimized, production-ready version to the `.build` directory
 * `gulp watch` to build the project, start and preview the build, and watch for changes
