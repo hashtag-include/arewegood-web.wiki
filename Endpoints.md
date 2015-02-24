@@ -16,4 +16,4 @@
   ]
 }
 ```
-
+The logs endpoint takes logs data, for a specific repository (based on the authorization info present, see above). A successful response should have __no body__, and a status code of `200`.
