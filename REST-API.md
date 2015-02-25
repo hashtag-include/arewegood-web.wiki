@@ -7,6 +7,7 @@ All API access is via the `http://arewegood.io` url. All requests must be authen
 
 ### POST /logs:access_token
 Pushes logs for the repository represented by the api key.
+__Content__:
 ```
 {
   logs: [
@@ -15,9 +16,9 @@ Pushes logs for the repository represented by the api key.
   ]
 }
 ```
-__type__ is a string that represent the type of log message that is being sent. Supported types are _info, error, debug, trace_ (each represents a level of logging). 
+__type__: a string that represent the type of log message that is being sent. Supported types are _info, error, debug, trace_ (each represents a level of logging). 
 
-__data__ contains any arbitrary content of a log message.
+__data__: any arbitrary content of a log message.
 
 #### Response
 A successful response will contain __no body__ and a status code of `200`
