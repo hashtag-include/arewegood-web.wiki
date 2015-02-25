@@ -7,6 +7,7 @@ All API access is via the `http://arewegood.io` url. All requests must be authen
 
 ### POST /logs:access_token
 Pushes logs for the repository represented by the api key.
+
 __Content__:
 ```
 {
