@@ -17,9 +17,9 @@ __Content__:
   ]
 }
 ```
-__type__: a string that represent the type of log message that is being sent. Supported types are _info, error, debug, trace_ (each represents a level of logging). 
+>__type__: a string that represent the type of log message that is being sent. Supported types are _info, error, debug, trace_ (each represents a level of logging). 
 
-__data__: any arbitrary content of a log message.
+>__data__: any arbitrary content of a log message.
 
 #### Response
 A successful response will contain __no body__ and a status code of `200`
